@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Html</title>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.nav{
+    background: rgb(151, 235, 235);
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+.nav ul{
+    display: flex;
+}
+
+.nav ul li{
+   list-style: none;
+   display: inline-flex;
+}
+
+.nav ul li a{
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: monospace;
+    color: black;
+    border-radius: 10px;
+}
+
+.nav ul li a:hover{
+    background: black;
+    color: rgb(151, 235, 235);   
+    transition: 1s; 
+}
+
+#home{
+    width: 100%;
+    height: 600px;
+    background: pink;
+}
+#product{
+    width: 100%;
+    height: 500px;
+    background: rgb(241, 241, 128);
+}
+
+#about{
+    width: 100%;
+    height: 500px;
+    background: rgb(255, 209, 124);
+}
+#services{
+    width: 100%;
+    height: 500px;
+    background: rgb(230, 137, 137);
+}
+    </style>
+</head>
+<body>
+<div class="nav">
+<ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#product">Product</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+</ul>
+
+</div>
+
+<section id="home">
+</section>
+
+<section id="product">
+</section>
+
+<section id="about">
+</section>
+
+<section id="services">
+</section>
+</body>
+</html>
